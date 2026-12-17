@@ -1,0 +1,1056 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#1e40af" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="MDS Call" />
+  <link rel="manifest" href="./manifest-call.json" />
+  <link rel="icon" type="image/png" sizes="192x192" href="data:image/png;base64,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" />
+  <link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAsQElEQVR42u2de5QdVZX/P+ecqrrPfr/SIUnnCQQC4RkRgQ4o6iAOMhrEURYjIzIzjjPqOAt/jjMh6rjG51JHHVEcZURFAkIQQRBJOkZBXiFAEvJOSAIk3Um/H/dW1Tm/P6ruTXfSgXT37eTe7tprNR26762ue2p/z/7uffZDcNzECJpXKepbDcuv8fM/XmLUtI5H5kujm4w3cIGAUxDWTKM9JWAhQigwRFKKIsAY38A6IS0f4+00sElY8Se0kLv2VL59I8vFIF24S7G/TtCy2AdhjtMdjrcslTQvlrRc6uV+Mrf5nmmuir0NYy4ymEUGM08KKy6EwmDA6AAyOhvp0ESAgXRy/0AgMMZHG29AILYIxJMIscb2M49ubXnvnvybmldatKzSsEyXKACWSpacLnK7/azLVjRoY11hhP8eDJdKlSgLlNwNFV0bjNDhXeXuS0bqMyEk3NFCUy6MBCmEdBDSDl7g93cjWCmMuk8K78Edj121L28Vlq834wWEcQCAESxZLnOKP6351wuUktcb7V8nrUQDRqP1AGjfR2BAyPA+RKQnk0pM8GU0BoFUSso4CIn2+vcJqX7q+/r2PS3vfvEQEJboQlOjwipd80orR3WmNd+zQCrnUxg+KK2Eo70+0J4PItwBRKTwkQzGQ8gADEhLSSuJ9vqzCH6m/ew39rS898XDdayIAGDC6wgz+8331PsJ53PGiJukchzt9WIwngAVKX0kxwoGA75AWNJKof1sVghzq+rPfnH74+/dP1jfxvqXxs6xl9ylghsRpunS+27w485aIeMfx7iOdnv8AB3CipQ/khHsyyLQGYx2e3yM6wgZ/7gfd9Y2XXrfDTl9C3TvRFqA0BxNv/DnU0Us/b/SSr7DeH1o7flC5Ll9JJEUwCQYLaWlhJVEe30Pm0zPDbv/9NevjJUSiVG/b6kRLBN62uJ736GE9WOhnEbt9XpEVCeS8fQTwJdWyjJ+9lXfeB/es+rqh1lqJMtE6FSPTEZhQpZKlq4SLBN6xuL7lkrp3AamzPgDPiKiOpGMLzUCIY2f9YVQ5VJaH6pouobO2+evYqmRtCCgZUQgECNW/jAeO33xih9YTvmNfqbDD2i+iGL2kRxPY6BBGBWrVF6264e7V1310cN1tMAACC4846KfVeGUf1/K2DXa63UBK+L6kZwoGACetFK21pm7yHb93ctrPtg+EhCoY1b+pbcwwz+5Erv8YWWl3q69Tg+EHSl/JCeSEwHK6IynrPIzjJCXVUy78u7OD388c6x06BhoixEsvQWWCW3s1A+VlTrfy3ZkQVrR+kdSHCItL9uRVVbqfGOnfsgyoVl6C4fOC8ZCgZYYxXLhT1987w+Ulb5Re11epPyRFKdoT1rllu/1/HD3qqs/mtPdUVuA5uaVFsuFP735nlssp+pG3+txI+WPpJgtge/1uJZTdeP05ntuYbnwm5tXWqOzAEvuUiy/xp9+yT2XSzvxiPEzYYw/4vyRFL1j7AsVs7Tb//bdq9/7u5wujwAAgRc967IVDb4W64QQ9ca4uczNSCIpdgxoIWxhjNmvpFkYpFYPHxkaXqGXnC5gqfS1/qm0Yg1GuzpS/khKR4Q02tXSijX4Wv80X5tyTBYg7/T+6nplV/zEdzu9MDEpkkhKjAsZT9kVlu92/s3uVX91+3BO8WEAMAJuETMuOr/C2P4Giaw3xntDZzmSSIpUtBAWGr1fuOq0l9c81Qm3mMFp1EMVe8lyCcu0UdkvKJWcYrRrIuWPpIRFGu0apZJTjMp+AZbpQMeHswBLjWQZZualK07WQr2I9mV4kBBFfSIpbSaEMEilpfEX7Fx51WaWIlgW1J8fQsOG5QKE0Vp/VsqYZYw2kfJHMhE8YmO0kTJmaa0/C8IEuj7EAhgJmKZL7j3VKHstxrej3T+SCWcFhHKF7569a/XVLwW6LbQEaG5eJUEYX5iPSCsRM2gdKX8kE8oKoLW0EjFfmI+AMIHOB627BEgz96Jf1mWs2ItSiLog8hMVtkQyoYyAEcJCG9Ma8zILtq55fytoIZubVykwDCh1pbJT9Vp7OlL+SCagERBae1rZqfoBpa4EQ3PzKiVb6ltNYArE+9C+ERHziWSiQgBBqOPvA2ipbw3ypZua75pihLNFINIG30QWIJIJS4NQwmB6hMnO29VyzWsycJHty6WVTmvj+5HyRzKhaZDxfWml0wb7cgjPAQSiOeg1FPUhj2TC8yCDMIHOA+Lcc2+196frnlMqfprWGU2U+hDJxBYtZUz6/sCG+p7Ws+S+dO0pQsg5OujFHyl/JBNdpNZZhJBz9qVrT5FCiDlC2jHQEf2JZLIYASOkHRNCzJFCy4VCWuSHU0QSyUQXI7SQFkLLhZaR+ozcSKJIJpMvCEIGAT8hgv83BN039WQgA0ZjpD7DAuYGXeaiE7DJpPyeNmT6PRDgugatDZYlsC1JPKZQSkAIBjPxFkCYYNOfa0FEfSaVBygEvQMe551ezef+YQHGwEvbu2jvzLJlVzebdnSxY08PBzuzSAHppI1tCXxtgt7MEwsJ2hKGhWYCRYDGcox3PB7wG93feN+DEOB5hurKGBeeXQfAW86py//e8w3bX+7m2Q3tPLzmFVqe2k9bR4Z00iLuqIkCBGl0FmFYaE2EObxSCoQIpqu6nh7VpxGAbUmEHDsPFiKccXIYtwbwPH3UeJsUYFlyWF5uTOEULwcCXwfUR4SolAIsJTh5Vjknzyrn2nc1sfXlbu57dA//d992du3tJZ2yiTkS358A5kAIZZWy8ispMAa6e108zxBzJHXVcWRAX4/Jqcm9ThtoPThAJquxLEFZ0kYI8I8BCEIE1EII0CEIM66P72s8zyClwLYlRhtqqmLEbDnk/nL/zriaA+0ZhBS4rs7zcqUkMVtiWxKZA+gYASFEsH4i3EAGr4cJd3khYO6MMj59w3z+5urZ/OTe7dx+73b2vNZHVbkz5nsoAk+Ykm13YilBR7eLpQRvObuOKxafxFmnVjJvZnnegRsJAnzfsGVnF8+91MGDq/byxLo2PN9QWWbjDbPbCREojjGQdTX9Ay6eb0jEFLVVMWaelGbalCTzZpZRVe5w2pwKfK2ZPb2MVNJiOAT09nls392NkpIN2zpp78qyZWc3e17rY+feHtraM/RnfCwlSMQtHFuGoCugdRgUHYIQaBpqq2J8+ob5XPeXs1j2nef55UMvk4grHLu0rYGYsfjekrr7HIdu78ryjrc08o8fOoVLzq8v+N9Z/dR+vnPHJh7+46tUlTt5RZUhuAayPn39PrYlaKhN8KaFNSw8tYpzT69m/uxyqitjBb2fgx0ZNm7v4pn1B1n3Ujt/XneAfW39uJ4hmVDEHQXHAAYlBZ09Lpdf2MjPvn5hYGWUDAoE38A38bXBUsGrfvHATv7tm+vo7nEpTw+/SUQAGAfl1xoyWZ+bbzyNT314fv7hBFyWPJ8dnRMcKE/OpwD4xo838uUfbiAeUxhj6O71UFIwc1qKi8+r5y8umcr5Z9QcAskgGeww5q4XbK7iqOYox7gGv0/JI1/f3pXlqRcO8NDqV/jD0/vZuacXXxvSSSukW8HuPRwAOrpdrmieyh1fvfCI++Wwzz8cELQ2KCVYv6WTf/rPp1m74SDVFTFcT0cAGG8A9PX7fOvfzuUDV87M8/PhFGSsMvjav3hgJx/7/NPUVsX4i0saeVfzSbz57DrKUocYpNaB8g72BwrKVgfxfimG8vbuXo/H17bywKq9PLzmVfa1DRCPSZIJ6wiHPh8GXVDD5/7udKQUzJtZRmW5M2QdfW2O8A8Gi+cH1qCr1+XaT6zh8efaqKl0cD0TAWC8OH9bR4ZlHz+TT1x/KllX49jjH7n1/WC3W/NMK01TU0xvTA75HeOk8McKCAyBzxPKK/v7+cUDO7nv0T28uKUDx5akktYQapQ7CBvI+CgpqK6MMaU2zuzpaS6/sJHmRfU01iXyQDja58utTVePy7WfXMMT6w5QVV5adKgkAJDjrW+9oIFffuvi/MIfL53T2uR3wpxlOBFK/4ZgGGQNs67mV7/bza13bmHtxnaScUUipvB9k/e/RRguc32N62lcV2MM1FXHuPLSaVz3l7M4+7Sq/OceztLm1qarx+Xqj63m+c0dlKWsknGMSwIAUgr6+j1W/E8zFyysPerDGFdLEPoYssgL5gZzdAhCsvc8spuv/HADW1/upiqkOoPDu8GZg8j3/3ZdTU+fRzym+MC7mvjMTadTXx3PbzxHswSbdnTxzr9diedrlBIlESJVFTOvvaXYd//uXpe3nFPPp2+YHzxcefyVMNjxiz9dKh+eBbRvsCzJgnmVvO+dM0gnbZ58vo2efo9kXA05kDt04Ba8P5mwUFLwp7Vt/PqxvUxvTHLq7PLAnxBDra+UAs831FfHmTYlya8e2U0iZkUAKBQAevo8Pv6hkznn9Gp8fXTHLJJBQBjkwPq+IZW0uOjcOha/aQqbtnfx0o4ukjH1upYEIJ2y6ezOcvfDuxnI+Fz6pgZyXTMH7wc5ECyYV8nuV/v48wsHSCesoq8yKXoAIAJT+i83zGdqfRJD8dOQYqSQuTj+SfUJrn3XTJJxiz8+2zospTmc49u2JO4oHvnjq3T3uFz+lsYg7CwP88OEwBjDm86q5d5HdtPd573h9U/42hS7Oc+6mrrqGLOml+WpSCSjW0tLCbJuwM+ryh36M/4xracOc4Ya6xJ8+47NfOF7L6KUQB/m6EoRpJTUVsb4yJI5dPe6J4SuThgADObfthUpfiGiWY4tWb+1k898fS2phDXsYdmwlIggkW9KTZxv/uQlHlr9CkqJI3Klgvwsw3VXz2bm1BQDWV3UjXZKJgXaRBXLY18/AQc6MnzyS88ghMAaYaTGAAZDLCb5zNfW0tqeQQoxhOfnTuuryx1ueF/xW4GoC8Rk2f1NcKB1/2N7WP3U/jCaM/L6Ca0hGVfs2NvLl3+wPkhDPwxFIvQ5rr58OrWVMVzPFG25YQSASSK51PEPvnsWj/7krVxyfj0HO7J4nhmxo+p6huqKGD+7fwcvbO444lxBhqBompri0jc10NPnFW3kLgLAJHOEHVty0bl1LP/Wxdz6+UVUlNl0hmnlIwMU9Gc1t9+7/SgWJ6BM77ykEa110U6biAAwCSVXCfb+K5r4zQ8u5aJz6jjQmR0RCHxtKEva3P/YHvYfHMhbmLxihSHSc0+vobLMKdr8oAgAk5QO5Q6uZp6U4t7vXsJHr5nL/oOZYwaBMWDbgtaDGVqe3JcHxVAaBNMbk8yeXkYm4xclDYoAcIIiMsN9jdffyiXAHS6WEvma4K/869n8w1/PGxEIchd99E/78hTrcMfbtiTz55ST9XRRsqBoAvx4KjqH6msNuWKYo6dy5PL2wwBNkKQmR5f1mqvpFeJQuvRwSYSDT4m//OmzwcCtd22lpuKNaYsxBsdRbNnZRcbVOJY84h4A5jaV4fumKM8DIgswHjuuNkMKSpQKYu4ypB4DGZ+O7ixdPS5dPS4d3VkGQoogZfBaFb5ecOh6x2olvFDZvvV/m1j8od9x12934XkaJcWwJZO5LFetDf/1r2fTfF49Hd3uG0aHDGBbgtda++np88KQ6JGvK0/bSFGcvfcjC1AgyRWPKyVQ4Vbn+Ybtu3t4dsNBdu7tZf3mDlxPs+uVXrp6DimY7xvK0zZNU1PYluT0kyuZeVKKc06rZvb09BBK4vsGIY+eEpKr292wrZOv3raBgYzPTf/+JN+9YzOf+vB8rnrrtCEWYjAITHDSxX//x3m8829X0tXrvu5hmTFBG5cDnVk27+jiTWfWDLEyxgTzRk+bW45tFWd6dASAQii+CQtRFPT0efzx2VZ+u/oV1m5sZ8eeHjp73CCpLKQIji2DqElO+YCDnVk27+wGYMVje5BSUJG2mTUtzdnzq3jnJVN5yzl1pJNWXtEPr0/IKVhvv8c/f/Fpsq6mstzBGMNL27u4/ubH+dv3zeHz/3xmPg1i8PtzjvGMxhRf/MRCPvz/Hqe2Kva6VEiEoHTsQxZu8PVyn7dYD/KLuiBGiODQpabC4Q+/eDsVafuInetEUh1tDu12m3Z0cedvdvHAyr1s39ODrw1xRxJzVL56LaegAdU3R6hSTndE2NXF9w2ZrM9ANqAvs6elufLSk7j2XU2cMqs8D4RcdVquTvc/vv083/jxRqbUJvKF6lIG199/MMMl59Xx829cREXaRptDvslgK4OAD3zqj/z+ideoSNmv2x9Ja8MZp1RSkQ7AlqubyP27szvL85s7Rpx6EQGgSAEw2Mxv2tHF9+/cwr2/283Bzmy+hSBhpzo9xicuRVipFbZi6enzqK5wuPry6fzdtfPyQMjVSK95ppW/+scWUkl72O52tiVp68jwlrNrWf7tS4g7Mt/F7vDP98S6Nt590yrSKft1O+UJoG/APypIlBQk46oorUBR1wPkEquSccUN75sTKBYnFgC5iqn9Bwb492+t47PfWMcTzx0g5ijKkhZSBslhuchPQSJJ4fUsJUgnLbSGJ547wPLfvszuV3s5a341FWU2re0ZPvDJNUHzLDm806m1oSxls35LJ739Hm+/qPFIKhQ6xNMbU6zd0M6GbZ0kYup1d++YE/QmGu7LtmXRJjOWTjZoUfD9wKz/euVeLr/hMX509zYAaiqdvNM7ng/aGPJ8PPc3b7t7G2/78O95sOUVvvi9F9m+p4dETL1uJZbrahpq4tx65xZ+07L3iFyeQzQNrr2yKZ8497prE0aqhvsq5nkDJUGBaisd1tz5DsqS1gmjQLm/29Pvce57HuJAZ5bKchvXPbHNoCwl6Rvw8EMn+1ijLVIK+gZ85s8q55EfXxbUWwyq9c1do2/AY/GHHmXv/n4cW0y4tPSitwBCCDJZTXevWxT309XjIiUkEwqvCDqheb4m7ihScWtEoUatDemE4rmX2lnx+z0IMbTCK9dzNJWwuOT8evr6vaKv7ppwADAmOGhpbR9g267ufNjxRIU7Abbt6qZ1mOSvE0vNzKg6Nefi+Hes2JHvajcc7Xzz2bUEpTBEADjuNxiG9/60tm2IaT4RYAT409o2XN8wETZDXxtSCcW6l9rZtbcn78APXnuAU2eXU5a0j6lVfASAQu9u2hCPWTzYspesq/O9/4+3Ay7DAv0HW/YSj1kTZpCcCtvMP/n8gfx6D6afANMbU1SU2XieYaL1JCh+ABjyu9QDq/YipTjubfd8P2j/98Cqvax7qZ1UQk2YqcoipFA79/YemaHKoUL6htpEkGMUWYATQD+0IR63+PqPNuarl44XFcqdlHb2uHz9RxuJx62wMdTEkMDPCjpFCBH4XLks0lwX6kRMMbUhievqkuiON+EAoA2k4ooXt3Zw89fWksnq4+IMa20wYfPXm7+ylhe3dpKKT5zdf3DEp6/fo7PHpaMrS2ePm//q6MrS2e0yMOAhJ2DucEnNB1BK0t4xwMM/fiuLzqgZtya5h09Dufmra7n1l1upqXRKdhLKG1sBQSphHTFZKvf/vf1e0N1hgnGgkskGFQIGMj5zm8rz+S+F7BKXU/qc2beUYN+BAT75pWd4aPUrVFdMTOXPra3rGQ50Zo+++UjBRGzKVzIAUFLQ2+/SvKieirR91FbdY1GC3I7/ams/P39gJz/51Xb27uunqsKZGGNB3+Dzv173vYnamKxkAKBDM31F89RD4YsC7fwA7V0Zbr93B+u3drLm6f281jZAKmlRWW5PeOWf6Epe8gDINcltrE1w7oKagtKfXE7/l76/nq//70Zqq2PEHEV1pRMkePlRT8YIACdYpBD0D3i86eJaysPc9EK02NA6oFZbdnWz/LcvM2t6Ovx5pPiTRUoisBVUO2nOOb0qSNIqkG7mQqm/fHAX7V3ZfHlf1Ig3sgBFx/8TjmLhqVV5QBSC71oqmD6z4tE9pCdorstx2Z0Y6pYdyyoO+9oTsPNYpbC+rqeprY4xf25Fwfi/NgYlBE8+38b2Pd1UpJ0IAMfwMEROacN8CaP98GR8UAncG8xTMxgO76kuguFmwffD/87kBoAgk/WZeVKaipQ9pOh6bCYg+PZgyyv4PkSDZ15ndzcGYwzG9/Jdu6SykLaNisWRjoMVT2AlkhjtYyWSWInk8MorBNrNku3uRkiJdrO4Pd1o38fr60P7Htp18xVIQkqElEPuZXIBgID/N52Uyk8kKUT4X0qB62meXX+QWExNmOzOgim91mjPA2MQloVyYjjpMpzycqxkCrusHCseRyoLYdnB2/JKGiqqOMrGIyA19dBrjTGgfXzXRWezZHu68Hp7yfZ2k+3sxM8MoN0sEAJCqYLRppKgQJ5vmNdUVrANIJfgtvu1Prbv7iHmSCa1/ufamGiN8VxAYMXixKpriFfXEq+uwU4kkU4MoWSotBq0DiyD54bTY4by+2MwwIdeK0RgURwHp7w836nLz2bxB/rJdHbQ37afbGcnbn8faI1Q6hAYRqkYRQ8AAyghKE/bhXOqtUEqwVPPH6Cj26W60pmUYU8RTnXMUQ4rmSRRO41EbT1ORQV2IglSBsDQGuN7GH8YaxF+H4lhFkeJTAR/xz80zV4p7HQZTnklZdOb8DIDuF1dDBxso2//PrLdXYBBKAsp5Yj9huIHgAHHEiyYV1GwCFBOdu7tRZuJl+N+rLu9drNIJ0ZySiPJugYStfVYyWReEbXnDX3f8XCUDgfTIFAASMsmUVdPor6BitnzGDjQRl/rPvrb9uP19SKUNSKrUDJhULeABei5M7QXN3dgW3JyxP1ziu/7GN/HSiZJNc0i3TgNp6ICEBjfQ2ezx1fhR+KXhEqtXTf/8+SURpKNU/H6+uh9dS+9r+4l09kROOqW/YZAsIr9mXmeobYqxuxwTnAhCzImTdhTiJC+aGIVlZTNmEmirgErmQqUfpBClUQ4bNA95u5dOQ4Vc06mbHoTAwfa6N69i762/WAM0j46EIreAmhjiDmSstAHGOvjCaJrgt5+jx17eoLGrRPVBAgRxOldP1D8plmkGk9C2jbG8/CzmWA9SzkGPKgPqc5mEKFVSDRMYaCtlc6d2+hvaw38Ccs6AgQlQYFyufqFXDPXM3T3uMGAiIlId4xBZ7NYyRSVp52cV3wdhhrf6LCqVJ36wVYhUVdPoraO/rZWOrZuYuDgAYRlBecKIRBKpyBmHHRkIjZ6Cg6aXIRSlM+aQ8WceVjxxBDFn/CnfsMAIV5dQ/fuXXRu24I30I90nNICQCTH8NC1Rrsuibp6quadSqy6BuN5k0fxXw8IQlA+aw7Jhil0bN1Mz97dQei3VD5LoWlKoWnVCd/1PQ9l29SccjplTTODBz9ZFf9oQMhmUU6MujPPIdnQSPumDaVTEFNIupIrAi9L2xzozCIoVT9AgAgebLymlpoFC3HKyofk0kRyWFDAGPxshmR9A7GKylJojRg2x+1xC2IJAv8waPo6a1qabKn2uhECYwLKUzF7Lg3nvxk7mRoax4/k9f0kyyr+5riWJWhrz7B9d3f4s8Lt1SXrBAuB9lykUtSffR7Vp50RnJhGaa0j3QlLoyJMCvID5gohOeq/4ORKXE+Xls4Igc5miZVVMGXRhaSmTot2/bHoVikANesZXtzSmbcKhZKZJ6WKdn7t65nuZH0DDYvejFNWgc5mIsUfg5REPYBvDF09hRuQkSuoP//MGirL7NJo+hru/GUzZlF7xkKM76M9l2CCXiQT1gLkane3hAMyCrHZyXAo9PQpSWZPT5PJ6uLu9y8EOpuhrClQfu15GK2jnX9SAIBgDtauvb1Bm/ICPfPc4OpzTq8mk/EL0mZlfJV/NrULFh5KUY6Uf7JYgCAZbufeHjp73bCIo0DcCriieSpKFWlXtKMpfySTiwLZlqTtYIaNWwNHuBCt0XOdJRadWcvsaWUMZIssGhQpfwSAwZy9P+uz7qX2PCgKoF94viGdtLjqbdPo6XOL51wgjPaUzYiUPwJA3hGWPLu+PZjULgoFrOBC77+iiaryIml/LiQ6myVRV593eMeycSgZTnop0JeSwddE8UBKpCTSkIgr/ryuja5el4q0XZBUFymDhLh5TWUseecMblu+7cQOwRAC47nEKiqpW3hOcLI7ig+qJPgaejOQ9Q12AXv7u37QTDjhgK2CQ8VSricqmYIYx5a82tbPMy8e4LILpuQ7uxXCFzYG/v6vT2b5Qy+fUCtgtEbaNrVnno2yY2Gc/9g/owz7pnb0GdIxwfmzJWc1SeZPlZTFxRHTX0YqnjZs3GvY8Irm6R2ati5NMiZwrABwEQDG2Q/wPMODLa9w2QVTCpYfLWXQbGvO9DTXXDGDW3+5lfqqGO7xBkJQAE3NmWfjVFSGJ7zHzlCVhL4MODYsWWRx7QUWcxsKz3AXzQ6+7+8y3P+sz91PeezrNJQnShMEJTMjLJgRYJhaH2fVTy8nnbQKlvEb5AYZDrRneNvf/J62jiyOJY5fs6zwlLdi9lyqTzvjUB7/CJS/ewBm1QmWXu1w5nSZt5y5zyByzTZHs16594XtP3MTJAHaug1fXOGyaqNPeYKSazBWMufoxkDckezY08NTL7TlfYNCWRdjoK46zpf+5Sx6et3jdzAmBMbziNfUUnXy/Hz10kiVf+EMyU8+GuPM6RJfhy08BzmtweyzUTq/g96fu1ZQUAS1ZYJvfsjh2jdbdPYHv48AMI5WwNew4vd7C35tFQ7gflfzSdx07Txa2zMFzUA9uvnRSMumdsHCfIruSIDbl4GZtYJvX+dQFhf4+pCSjvezUDIAmq/hM1faXHmWor3XlBQISgoAvjakkzYPtbxCa3sGJQs7MDvnD9zy8TNZdEYN7V3Z/OC8caM+nkflvFOwy8pHnM8fzE2DLy4ZqvzH2zfLOd+febfNyVMk/dnSydQoKQAYAzFbsO9APz//9c5wAy1suxQBJOOK7y49n9rKGL39fkGnUQ5R/rCAvaxp1qh4f9cAXHmWxWlT5QlR/sHrZgyUxQU3XmqT8UBGABgvxmCIxSzu+e3LZF2NlIUtmM9ZgVNmlXP3f19MRZlN33iAwBikUlTOO3WU1hDKYvDBC62iKP/N0aHLTlPMnyroKxErUHoAMJBKKF7Y0sGvV+5BCIEucMhSSYHnG844uZLl3z4EAssq0BMNd//09CbiYeuSkcb7+7KB4zujNojvF8OOa0xwOLZ4viLjmpKwAiVZTWGMwbEl37ljc1jUXvi2KZYKQHDmyZXc/e2LqUjbdHS5BXGMjdZBx7Y584JUhxFulUIEJ7JnzVT5g7xiCVIAnDtTYRXYP4sAMDRwQjppsXbDQe5/bA9SFt4K5EDgh5bg3u9ewtnzq9h3YGBspj0Me1bOPQUVTwQfZhQ7rSUFpzbKIYp3wgEQfm+qFVSnBF4J1OyUbD2drw3JhM2X/ufFYMSpGJ+dMDeW6bS5Faz4n2Y+9sGT81ZnVLu/7+NUVJJqnDrimP/hNKg8XpzPJhULTqQjCzDOfDMRk2zd3cP/3r0t77yOj4MncL2gl9D175k1+vCrEBjfp7xpdtCye4waUqxDbUopQa6kK6p931BV7vDN219i/dZOLCXGZdidMcEpaHefxw2ffSKMPo185y7U7n845YhkkgLAhLtzf0bzr19+FtfTufG1BadbSgq+etsG1m/tJJ20Rg603O4/Y2ZBdv9IIgDklbOizGLNM6187+eb85y9kFbGUoKHVr/C9362mZrK2OhSpsPIT6K+YVSRn0giABxdST1DVYXDV2/byHMvtQfRmwKAQJvgYOxAR4abv7oW25GMKuAapjykGqcGA6S1jjQvAkDhqZDraf5+6ZN0drv5jMUxAUAbhIDPfXMdL7/WRzKmRqe7xiAdh3TjtKh/ZwSA8aNC6ZTFhm1d3Py1tSCCg6zRYiBHfX66Ygd33L+TmopRUp9w90/U1GJXVOTHfUYSAaDg4nmGuqoYP7t/B9+6/SVsS4xqALbWBqUEL7/ay7LvvEBluYM/FtpiDMm6hgk3kysCQBGK62lqq+J86fvrufM3u/IpDSPQVYwJUg0+/oWn6ejOYlujP9YP0h6SxGvrI+c3AsDx8gmCLhIfW/Ykf3y2dUQg8MPd/3s/28TvH3+NyjJ7VFYkR3+M5x2awB45vxEAjgsAwuhNIm7xkX97guc3dQQg8MwbUh9LCZ7b2M5Xb9s4+pDnEAwIErX1Udw/AsDxFa2DjNH2Lpcl//yHAATW0S2BCQu+e/o9PrbsKVxPj73iTGtULI5TUYEeh27OxUqmRASA4pAgYU7R2e3y/k+sYfXT+49Kh3KnvV/54QZe2NJBWcoe21mCEGjfxy4vD2L/4xD9cYuUUXk6ygUqHhD4hmRc0d3rcvXHVvOL3+zMpznnHtJwp72uVwDtMoZETV0wmbyQO6wIOr5tfk3nrVdx+F6B7D5gONBjsFXxA2FSjBfxtcG2JamkxSf+8xm+8eONKCXCXlSmMKe9wy2uZRGvqg6GWRTYx1FS8OIenQdEsfheAOv3ajKeiUoii80nkAISccXS/36Bm/7jz3R0Z/NljmM+7R2G/0snhkomCz7NxQBJB57erjnYa4qmKiz3EVdu8LFUVBFWlNEhY6C+JsadD+7iHTc8xsZtnfziNzv56Yodoz/tPRr/T5ehHKfg4c9c7e3+Ls2KZ32EOPEd2XTYtXvtLs0zOzXpWGl0ibOYhOJ5htqqGNt393DVP6wGoKrcwS9kc0tjiJVXIKTC4I+LwqVigjsf97jqHEVVUuSV8EQBQAi4bZVbUj1CJ+2IQc8zpFM2/RmPgYyHUgUelypEcPg1jtbMsYImtZ+/91BJ6ImgHa4PloSfrPb4w6bS6hE6qWds6jD0KQvdwSDs+eOUlRfcAR7q3EN5AlZt1PzXA24wuEIcvy7NOuxBaiu4f63Pdx91qUiIkrIAFpNcxmXHNAZp2ah4fNzHmfoaypPwi8dduvsNN19pU54Q+d/lut0V0gHPTenJRXd/1OLx/d+7xCzyXaQjAExWEQKjNSoeRyjruHASraEyKfj1Wo/Nr2muv9jmHWcobDUOHy//H3hyu+b2P7j8YZOmIhH8vNQyPkpmPkApASDX87PhvAtG3PVtLKIk9Gch6xlOaZRccqri3JmSWfWSpFMYa7OzNZgQs3KDz3Mva3wfyhLRhJhIDl/YeOK4n1D5GuI2JBzB9lbDS68Gky+rUuCosY9I0sZwsCc4hbakIBkD4ZSu8kcAGEfHwk6kgqHex9uxNwEHT9iQdALnvj8LfQXiJnEHkuGw8lIfkBcBYFx5+Ymd7ZsDAoASFCzeZ0zxNuSKAFA0boDATqSKxyBBSUVmjqfIaAnGxxG2EomoCKY0ABDVqI6PGxApf2kAwJioT0ckkxcARrBOSAcgqtiOZDJSIBP5AZFMaid4qxAy6CUSSSSTDQBCyxcQkREouEQNsErEB5B6ndEeiIgKFUyMCQZgRFICADBmm9FupnRGG5eC/hvc7q7ICpQCABp62jYZo7fJKBJU4JWNDGpJPKZnnrnJlcjHUTYGEwGgQKLdbHQSXAoAADCYFowAEx0LF8oBzvZ0R6fBpQIAgfs77fX0SKFUtG0VQv+DgXjjXQ4ZSSEAsOQutavlmteM0auFihuMiGjQ2DxghJR4fX0BDYoAUNwAaN5fJ0IadDdSieg8rDAUyPgeOpuNpsIUOwBaWhb7IIj7/gO+27tfSktGNGjsANCui9vTHTTGjZazmH0AYZqbH7O2rrmm1RjvDmElhYEoQ3TMTMjg9vZGFKgUnOCWlsUajFBG3Ka9/owIgtjRtjVGK5DtjSJBJQEAEJoly+Wu1X+1Ee3+UlpJaUx0JjBWRzjb2YnORo5wCQAAOG2JASOklF/SOuMJIUusx1eRGQAp8TMZ/IF+hFLRghQ9AJYFVmDnyvdsMr57q7RSksgKjM0R9lwynR2RI1zEMnRr2nAXgKycPuNPWmSvl8JKhw02Ihs+CgAYrRFKkpwyNehfGFGhIrYAwVMzLLlFvLzmynaM/xlhJWWUHzR6P0CGfoCfGYiS40oDAMBy4bPkLrV71bqfarfrd8pKWVHh/Gjtq8Lr78Pt6kJGWSYlAgCA5esNLNNKyuu0l9knpC2JLMHoDIHWDBxsi+hPSQGAZZold6kdj121z2j3OqQSIDRRVGjENEgoRd/+ffhROLSUAAAsv8Zvbl5p7V793t9pr3+ZcqosA160ZCP0hZXC7e4ic6ANaVkRDSo2lvp6v9y163bNEqO6HjxtZdn0q05SVvp8owc8oir6ESAgSI2Wtk1ySiPG9yNLUBIWIG8J0Cw1cveqqz/q+733KLvKMsZko6U7dhokLYv+tv14fb1RNKjkAIAwLLsFlhop3N4bfa/3KcupdEBHdOiYVzmoD+h99ZWIBpUSBTokLYYWROfL/9RfMe3Ku42Us6RKnmGC3h+S6KDsmKiQzmZJTpka1QgU02MZ2cuXSlimAaYvXvEDyym/0c90+GAEIvIL3hAArkvDOYtITmkM+gZFQCgVCzDIErBUsnSV6Lr91PvLp1+NUM5lQsjA04tA8LoAQGu055GaelKUGlGaFmDQ+5YawTKhpy2+9x1KWD8WymnUXq8XgCp6skcDgfE8Gs67gERdfWQFSsMJHj62wTKhaV5p7Vl19cM6032e9jMPS7vcEsISJkidiDy94RbOGDp3bosKZUrcAhySJXcpll/jAzRdet8NoL4gVHyq9nrAmBwtira5w63A+ReQqI2sQOkDINjXwusIM/vN99T7CedzxoibpHIc7fViMJ6IqNEQAMQqq2hYdGEUEp0YAAileaVFy6UewLTmexZI5XwKwwellXC01wfa80GEnagnMRjCkGjN6WdSPmtOVDY5YQCQswZLlsscLZrW/OsFSsnrjfavk1aiAaPRegC07yMwYVqFmHQ0yRikZdN44cVIJxZZgokDgJwslSw5XeSAMOuyFQ3aWFcY4b8Hw6VSJcoAjHYxOgvoQ13pRP6+Jm5YNbQCZTNmUnvmOehsJrICEwsAg4DQvFjmqBHA3OZ7prkq9jaMuchgFhnMPCmsuBAqmNQUlh4EwJjg/oDvU3/OIpL1DZFDPDEBMIgaNa9S1LeanFUAYIlR0zoemS+NbjLewAUCTkFYM432lICFCKEmbEQ1dIjtdBlTFl0YdY84AfL/AeQ9VU23xbaYAAAAAElFTkSuQmCC" />
+  <title>MDS Call — تطبيق المكالمات</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, 'Noto Sans Arabic', system-ui, -apple-system, sans-serif;
+      background: #f0f4f8;
+      color: #0f172a;
+      -webkit-font-smoothing: antialiased;
+    }
+    .ltr { direction: ltr; text-align: left; }
+    .fade-in { animation: fadeIn 0.2s ease-out; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .pulse-ring {
+      animation: pulseRing 1.5s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+    }
+    @keyframes pulseRing {
+      0% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.55); }
+      70% { box-shadow: 0 0 0 22px rgba(34, 197, 94, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
+    }
+    .dial-btn:active {
+      transform: scale(0.93);
+      background-color: #dbeafe;
+    }
+    .toast-enter { animation: toastSlide 0.22s ease-out; }
+    @keyframes toastSlide {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body class="min-h-screen overflow-x-hidden">
+
+  <!-- ==================== INCOMING CALL NOTIFICATION BANNER ==================== -->
+  <div id="incoming-call-banner" class="hidden fixed top-3 inset-x-3 sm:inset-x-auto sm:left-1/2 sm:-translate-x-1/2 sm:w-[400px] z-[70] bg-slate-900 text-white rounded-3xl shadow-2xl border border-emerald-500/40 p-4 fade-in">
+    <div class="flex items-center gap-3">
+      <div id="incoming-avatar" class="w-12 h-12 rounded-full bg-emerald-600 text-white font-bold text-lg flex items-center justify-center shrink-0 pulse-ring">م</div>
+      <div class="min-w-0 flex-1">
+        <p class="text-[11px] text-emerald-300 font-semibold">مكالمة واردة عبر MDS Call...</p>
+        <p id="incoming-name" class="text-sm font-bold truncate"></p>
+        <p id="incoming-phone" class="text-xs text-slate-300 ltr text-right truncate"></p>
+      </div>
+      <div class="flex items-center gap-2 shrink-0">
+        <button type="button" id="incoming-decline-btn" class="w-11 h-11 rounded-full bg-rose-600 hover:bg-rose-700 text-white flex items-center justify-center shadow-md transition" title="رفض">
+          <i data-lucide="phone-off" class="w-5 h-5"></i>
+        </button>
+        <button type="button" id="incoming-answer-btn" class="w-11 h-11 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white flex items-center justify-center shadow-md transition" title="رد">
+          <i data-lucide="phone" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== AUTH / LOGIN SCREEN ==================== -->
+  <div id="auth-view" class="min-h-screen flex items-center justify-center p-4 bg-gradient-to-br from-[#e8f5e9] via-[#f0f4f8] to-[#e0f2fe]">
+    <div class="w-full max-w-md bg-white rounded-3xl shadow-2xl border border-slate-200/80 overflow-hidden fade-in">
+      <div class="px-7 pt-8 pb-5 text-center bg-gradient-to-b from-emerald-50/80 to-white">
+        <div class="w-16 h-16 mx-auto rounded-2xl bg-emerald-600 text-white shadow-lg shadow-emerald-200 flex items-center justify-center mb-4">
+          <i data-lucide="phone-call" class="w-8 h-8"></i>
+        </div>
+        <h1 class="text-2xl font-bold text-slate-900">MDS Call</h1>
+        <p class="text-xs sm:text-sm text-slate-500 mt-1">سجّل الدخول برقم هاتف MDS أو عبر حسابك في MDS Mail</p>
+      </div>
+
+      <!-- Step 1: Phone -->
+      <div id="auth-phone-step" class="p-7 space-y-4">
+        <form id="phone-login-form" class="space-y-4" novalidate>
+          <div>
+            <label for="login-phone-input" class="block text-xs font-bold text-slate-700 mb-1.5">رقم هاتف MDS</label>
+            <div class="relative">
+              <i data-lucide="phone" class="w-4 h-4 text-emerald-600 absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+              <input id="login-phone-input" type="tel" placeholder="+20 10X XXX XXXX" class="w-full pr-10 pl-4 py-3 rounded-xl border border-slate-300 text-sm bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-emerald-400/40 focus:border-emerald-600 ltr" />
+            </div>
+            <p id="err-phone-login" class="hidden text-xs text-rose-600 mt-1.5"></p>
+          </div>
+          <button type="submit" class="w-full py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold flex items-center justify-center gap-2 shadow-md transition">
+            <span>دخول وإرسال OTP إلى MDS Mail</span>
+            <i data-lucide="arrow-left" class="w-4 h-4"></i>
+          </button>
+        </form>
+
+        <div class="relative flex items-center py-1">
+          <div class="flex-grow border-t border-slate-200"></div>
+          <span class="shrink mx-3 text-xs text-slate-400 font-semibold">أو</span>
+          <div class="flex-grow border-t border-slate-200"></div>
+        </div>
+
+        <button type="button" id="quick-mds-login-btn" class="w-full py-3 px-4 rounded-xl bg-blue-50 hover:bg-blue-100 border-2 border-blue-200 text-[#1a73e8] text-sm font-bold flex items-center justify-center gap-2.5 transition">
+          <i data-lucide="mail" class="w-4 h-4"></i>
+          <span>تسجيل الدخول عبر MDS Mail</span>
+        </button>
+
+        <p class="text-[11px] text-center text-slate-400">
+          متصل بـ <a href="https://mds-mail.netlify.app/" target="_blank" rel="noopener noreferrer" class="text-emerald-700 font-semibold hover:underline ltr inline-block">mds-mail.netlify.app</a> وقاعدة البيانات السحابية
+        </p>
+      </div>
+
+      <!-- Step 2: OTP -->
+      <div id="auth-otp-step" class="hidden p-7 space-y-4 fade-in">
+        <div class="text-center">
+          <h2 class="text-lg font-bold text-slate-900">أدخل رمز التأكيد (OTP)</h2>
+          <p id="otp-sent-to" class="text-xs text-emerald-700 font-semibold mt-1 ltr text-center"></p>
+        </div>
+        <form id="otp-verify-form" class="space-y-4">
+          <input id="otp-input" type="text" inputmode="numeric" maxlength="6" placeholder="• • • • • •" class="w-full py-3 rounded-xl border-2 border-slate-200 text-center text-2xl font-bold tracking-[0.4em] text-emerald-800 bg-slate-50 focus:bg-white focus:outline-none focus:border-emerald-600 ltr" />
+          <p id="err-otp-login" class="hidden text-xs text-rose-600 text-center"></p>
+          <button type="submit" class="w-full py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold transition">تأكيد والدخول</button>
+        </form>
+        <div class="p-3 rounded-xl bg-emerald-50 border border-emerald-200 text-center space-y-1">
+          <button type="button" id="toggle-otp-btn" class="text-xs font-bold text-emerald-800 hover:underline">عرض رمز OTP للاختبار</button>
+          <p id="otp-preview" class="hidden font-mono font-bold text-emerald-900 tracking-widest ltr text-center"></p>
+        </div>
+        <button type="button" id="otp-back-btn" class="w-full text-xs text-slate-500 hover:text-slate-800 font-semibold">تغيير رقم الهاتف</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MAIN ANDROID PHONE APP ==================== -->
+  <div id="app-view" class="hidden min-h-screen flex items-center justify-center sm:p-4 bg-[#e2e8f0]">
+    <div class="w-full sm:max-w-[420px] h-screen sm:h-[760px] bg-white sm:rounded-[34px] sm:shadow-2xl sm:border border-slate-200 flex flex-col overflow-hidden relative">
+
+      <!-- Top Header -->
+      <header class="px-5 py-3.5 bg-white border-b border-slate-100 flex items-center justify-between shrink-0">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <div id="me-avatar" class="w-9 h-9 rounded-full bg-emerald-600 text-white font-bold text-sm flex items-center justify-center shrink-0">م</div>
+          <div class="min-w-0 leading-tight">
+            <p id="me-name" class="text-sm font-bold text-slate-900 truncate"></p>
+            <p id="me-phone" class="text-[11px] text-emerald-700 font-medium ltr text-right truncate"></p>
+          </div>
+        </div>
+        <div class="flex items-center gap-1.5 shrink-0">
+          <span id="cloud-dot" class="w-2.5 h-2.5 rounded-full bg-amber-400" title="حالة الاتصال"></span>
+          <button type="button" id="logout-btn" class="p-2 rounded-full hover:bg-rose-50 text-slate-500 hover:text-rose-600 transition" title="تسجيل الخروج">
+            <i data-lucide="log-out" class="w-4 h-4"></i>
+          </button>
+        </div>
+      </header>
+
+      <!-- TAB 1: ANDROID KEYPAD -->
+      <main id="tab-keypad-view" class="flex-1 flex flex-col justify-between p-5 overflow-y-auto fade-in">
+        <!-- Dialed Number Display -->
+        <div class="flex-1 flex flex-col items-center justify-center min-h-[110px]">
+          <p id="dial-match-hint" class="text-xs font-bold text-emerald-700 h-5 mb-1"></p>
+          <div class="w-full flex items-center justify-center gap-2">
+            <input
+              id="dial-input"
+              type="text"
+              placeholder="أدخل الرقم..."
+              class="w-full text-center text-3xl font-semibold tracking-wider text-slate-900 bg-transparent focus:outline-none ltr"
+            />
+          </div>
+          <p id="dial-error" class="hidden text-xs text-rose-600 font-semibold mt-2 text-center"></p>
+        </div>
+
+        <!-- 3x4 Android Dial Pad -->
+        <div class="space-y-4">
+          <div class="grid grid-cols-3 gap-3 max-w-[300px] mx-auto ltr" id="dial-pad">
+            <button type="button" data-digit="1" class="dial-btn h-16 rounded-full bg-slate-100 hover:bg-slate-200/80 flex flex-col items-center justify-center transition"><span class="text-2xl font-medium text-slate-900">1</span><span class="text-[9px] text-slate-400">&nbsp;</span></button>
+            <button type="button" data-digit="2" class="dial-btn h-16 rounded-full bg-slate-100 hover:bg-slate-200/80 flex flex-col items-center justify-center transition"><span class="text-2xl font-medium text-slate-900">2</span><span class="text-[9px] text-slate-400 font-semibold">ABC</span></button>
+            <button type="button" data-digit="3" class="dial-btn h-16 rounded-full bg-slate-100 hover:bg-slate-200/80 flex flex-col items-center justify-center transition"><span class="text-2xl font-medium text-slate-900">3</span><span class="text-[9px] text-slate-400 font-semibold">DEF</span></button>
+            <button type="button" data-digit="4" class="dial-btn h-16 rounded-full bg-slate-100 hover:bg-slate-200/80 flex flex-col items-center justify-center transition"><span class="text-2xl font-medium text-slate-900">4</span><span class="text-[9px] text-slate-400 font-semibold">GHI</span></button>
+            <button type="button" data-digit="5" class="dial-btn h-16 rounded-full bg-slate-100 hover:bg-slate-200/80 flex flex-col items-center justify-center transition"><span class="text-2xl font-medium text-slate-900">5</span><span class="text-[9px] text-slate-400 font-semibold">JKL</span></button>
+            <button type="button" data-digit="6" class="dial-btn h-16 rounded-full bg-slate-100 hover:bg-slate-200/80 flex flex-col items-center justify-center transition"><span class="text-2xl font-medium text-slate-900">6</span><span class="text-[9px] text-slate-400 font-semibold">MNO</span></button>
+            <button type="button" data-digit="7" class="dial-btn h-16 rounded-full bg-slate-100 hover:bg-slate-200/80 flex flex-col items-center justify-center transition"><span class="text-2xl font-medium text-slate-900">7</span><span class="text-[9px] text-slate-400 font-semibold">PQRS</span></button>
+            <button type="button" data-digit="8" class="dial-btn h-16 rounded-full bg-slate-100 hover:bg-slate-200/80 flex flex-col items-center justify-center transition"><span class="text-2xl font-medium text-slate-900">8</span><span class="text-[9px] text-slate-400 font-semibold">TUV</span></button>
+            <button type="button" data-digit="9" class="dial-btn h-16 rounded-full bg-slate-100 hover:bg-slate-200/80 flex flex-col items-center justify-center transition"><span class="text-2xl font-medium text-slate-900">9</span><span class="text-[9px] text-slate-400 font-semibold">WXYZ</span></button>
+            <button type="button" data-digit="*" class="dial-btn h-16 rounded-full bg-slate-100 hover:bg-slate-200/80 flex items-center justify-center text-2xl font-medium text-slate-900 transition">*</button>
+            <button type="button" data-digit="0" class="dial-btn h-16 rounded-full bg-slate-100 hover:bg-slate-200/80 flex flex-col items-center justify-center transition"><span class="text-2xl font-medium text-slate-900">0</span><span class="text-[10px] text-slate-400 font-semibold">+</span></button>
+            <button type="button" data-digit="#" class="dial-btn h-16 rounded-full bg-slate-100 hover:bg-slate-200/80 flex items-center justify-center text-2xl font-medium text-slate-900 transition">#</button>
+          </div>
+
+          <!-- Action Row: Clear / Call / Backspace -->
+          <div class="grid grid-cols-3 items-center max-w-[300px] mx-auto pt-1 pb-2">
+            <div class="flex justify-center">
+              <button type="button" id="dial-plus-btn" class="w-12 h-12 rounded-full hover:bg-slate-100 text-slate-500 font-bold text-lg transition" title="إضافة +">+</button>
+            </div>
+            <div class="flex justify-center">
+              <button type="button" id="dial-call-btn" class="w-16 h-16 rounded-full bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white shadow-lg shadow-emerald-200 flex items-center justify-center transition" title="اتصال">
+                <i data-lucide="phone" class="w-7 h-7"></i>
+              </button>
+            </div>
+            <div class="flex justify-center">
+              <button type="button" id="dial-backspace-btn" class="w-12 h-12 rounded-full hover:bg-slate-100 text-slate-600 flex items-center justify-center transition" title="حذف">
+                <i data-lucide="delete" class="w-5 h-5"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </main>
+
+      <!-- TAB 2: CONTACTS -->
+      <main id="tab-contacts-view" class="hidden flex-1 flex flex-col overflow-hidden fade-in">
+        <div class="p-4 border-b border-slate-100 flex items-center justify-between gap-2 shrink-0">
+          <h2 class="text-base font-bold text-slate-900">جهات الاتصال</h2>
+          <button type="button" id="open-add-contact-btn" class="px-3 py-1.5 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold flex items-center gap-1.5 transition">
+            <i data-lucide="user-plus" class="w-3.5 h-3.5"></i>
+            <span>إضافة رقم</span>
+          </button>
+        </div>
+
+        <div id="contacts-list" class="flex-1 overflow-y-auto divide-y divide-slate-100 p-2"></div>
+      </main>
+
+      <!-- Bottom Navigation Bar (Android Phone Tabs) -->
+      <nav class="h-16 bg-slate-50 border-t border-slate-200 grid grid-cols-2 shrink-0">
+        <button type="button" id="nav-keypad-btn" class="flex flex-col items-center justify-center gap-1 text-emerald-700 font-bold text-xs transition">
+          <span class="px-5 py-1 rounded-full bg-emerald-100">
+            <i data-lucide="grip" class="w-5 h-5"></i>
+          </span>
+          <span>لوحة المفاتيح</span>
+        </button>
+        <button type="button" id="nav-contacts-btn" class="flex flex-col items-center justify-center gap-1 text-slate-500 font-semibold text-xs transition">
+          <span class="px-5 py-1 rounded-full">
+            <i data-lucide="users" class="w-5 h-5"></i>
+          </span>
+          <span>جهات الاتصال</span>
+        </button>
+      </nav>
+    </div>
+  </div>
+
+  <!-- ==================== ACTIVE CALL SCREEN ==================== -->
+  <div id="active-call-overlay" class="hidden fixed inset-0 z-[60] bg-gradient-to-b from-[#064e3b] via-[#0f172a] to-[#020617] text-white flex flex-col items-center justify-between p-8 fade-in">
+    <div class="text-center pt-6 space-y-1">
+      <p id="call-status-label" class="text-sm text-emerald-300 font-semibold">جاري الاتصال...</p>
+      <p id="call-timer" class="text-xl font-mono text-white/90 ltr">00:00</p>
+    </div>
+
+    <div class="flex flex-col items-center gap-4">
+      <div id="call-peer-avatar" class="w-28 h-28 rounded-full bg-emerald-600 text-white text-4xl font-bold flex items-center justify-center pulse-ring shadow-2xl">م</div>
+      <div class="text-center">
+        <h2 id="call-peer-name" class="text-2xl font-bold"></h2>
+        <p id="call-peer-phone" class="text-sm text-emerald-200 ltr text-center mt-1"></p>
+      </div>
+    </div>
+
+    <div class="w-full max-w-xs flex items-center justify-center gap-6 pb-6">
+      <button type="button" id="mic-toggle-btn" class="flex flex-col items-center gap-2 text-xs font-semibold text-white/80 transition">
+        <span id="mic-circle" class="w-16 h-16 rounded-full bg-white/15 hover:bg-white/25 flex items-center justify-center transition">
+          <i id="mic-icon" data-lucide="mic" class="w-7 h-7"></i>
+        </span>
+        <span id="mic-label">الميكروفون</span>
+      </button>
+
+      <button type="button" id="speaker-toggle-btn" class="flex flex-col items-center gap-2 text-xs font-semibold text-white/80 transition">
+        <span id="speaker-circle" class="w-16 h-16 rounded-full bg-white/15 hover:bg-white/25 flex items-center justify-center transition">
+          <i data-lucide="volume-2" class="w-7 h-7"></i>
+        </span>
+        <span id="speaker-label">السبيكر</span>
+      </button>
+
+      <button type="button" id="end-call-btn" class="flex flex-col items-center gap-2 text-xs font-semibold text-rose-200 transition">
+        <span class="w-16 h-16 rounded-full bg-rose-600 hover:bg-rose-700 flex items-center justify-center shadow-lg shadow-rose-900/50 transition">
+          <i data-lucide="phone-off" class="w-7 h-7"></i>
+        </span>
+        <span>إغلاق</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- ==================== ADD CONTACT MODAL ==================== -->
+  <div id="add-contact-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/50 backdrop-blur-[1px]">
+    <div class="w-full max-w-sm bg-white rounded-3xl shadow-2xl border border-slate-200 overflow-hidden fade-in">
+      <div class="px-5 py-4 bg-emerald-600 text-white flex items-center justify-between">
+        <h3 class="text-sm font-bold">إضافة جهة اتصال</h3>
+        <button type="button" id="close-add-contact-btn" class="p-1 rounded-full hover:bg-white/15"><i data-lucide="x" class="w-4 h-4"></i></button>
+      </div>
+      <form id="add-contact-form" class="p-5 space-y-3.5" novalidate>
+        <div>
+          <label for="new-contact-phone" class="block text-xs font-bold text-slate-700 mb-1">رقم هاتف MDS (يجب أن يكون مسجلاً بالمنصة)</label>
+          <input id="new-contact-phone" type="tel" required placeholder="+20 10X XXX XXXX" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-400/40 focus:border-emerald-600 ltr" />
+          <p id="err-add-contact" class="hidden text-xs text-rose-600 mt-1.5"></p>
+        </div>
+        <div>
+          <label for="new-contact-name" class="block text-xs font-bold text-slate-700 mb-1">الاسم (اختياري)</label>
+          <input id="new-contact-name" type="text" placeholder="اتركه فارغاً لاستخدام اسمه بالمنصة" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-400/40 focus:border-emerald-600" />
+        </div>
+        <button type="submit" class="w-full py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold transition">إضافة</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==================== CONTACT ACTIONS MODAL (Call / Block) ==================== -->
+  <div id="contact-actions-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/50 backdrop-blur-[1px]">
+    <div class="w-full max-w-xs bg-white rounded-3xl shadow-2xl border border-slate-200 overflow-hidden fade-in p-6 text-center space-y-4">
+      <div id="action-avatar" class="w-16 h-16 mx-auto rounded-full bg-emerald-600 text-white text-2xl font-bold flex items-center justify-center"></div>
+      <div>
+        <h3 id="action-name" class="text-lg font-bold text-slate-900"></h3>
+        <p id="action-phone" class="text-xs text-slate-500 ltr text-center mt-0.5"></p>
+        <span id="action-blocked-badge" class="hidden inline-block mt-2 px-2.5 py-0.5 rounded-full bg-rose-100 text-rose-700 text-[11px] font-bold">محظور — يُغلق اتصاله تلقائياً</span>
+      </div>
+      <div class="space-y-2 pt-2">
+        <button type="button" id="action-call-btn" class="w-full py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold flex items-center justify-center gap-2 transition">
+          <i data-lucide="phone" class="w-4 h-4"></i>
+          <span>اتصال</span>
+        </button>
+        <button type="button" id="action-block-btn" class="w-full py-2.5 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 text-sm font-bold flex items-center justify-center gap-2 transition">
+          <i data-lucide="ban" class="w-4 h-4"></i>
+          <span id="action-block-label">حظر الرقم</span>
+        </button>
+        <button type="button" id="close-action-modal-btn" class="w-full py-2 rounded-xl text-xs text-slate-500 hover:bg-slate-100 font-semibold">إغلاق</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toast-container" class="fixed bottom-5 left-5 z-[80] flex flex-col gap-2 pointer-events-none"></div>
+
+  <script>
+    // ==================== SHARED CONFIG ====================
+    const MDS_MAIL_LIVE_URL = 'https://mds-mail.netlify.app/';
+    const MDS_MAIL_ORIGIN = 'https://mds-mail.netlify.app';
+    const MDS_MAIL_KEY = 'mds_mail_state_v1';
+    const MDS_CALL_KEY = 'mds_call_state_v1';
+
+    const FIREBASE_CONFIG = {
+      apiKey: "AIzaSyAPs9eP4PYeOgPZ5i4tGucOQ-XHHU_hn_c",
+      authDomain: "mds-chat-a.firebaseapp.com",
+      projectId: "mds-chat-a",
+      storageBucket: "mds-chat-a.firebasestorage.app",
+      messagingSenderId: "201252777722",
+      appId: "1:201252777722:web:b200e1f0ecf49a4655e343",
+      measurementId: "G-T7ZNQS1V1S"
+    };
+
+    let fsDb = null;
+    let ringtoneInterval = null;
+    let callTimerInterval = null;
+    let callSeconds = 0;
+    let activeCallDocId = null;
+    let incomingCallDoc = null;
+    let speakerOn = false;
+    let micMuted = false;
+    let localMicStream = null;
+    let pendingOtp = null;
+    let selectedActionContactEmail = null;
+
+    function safeRead(key) {
+      try { const r = localStorage.getItem(key); return r ? JSON.parse(r) : null; } catch (e) { return null; }
+    }
+    function safeWrite(key, data) {
+      try { localStorage.setItem(key, JSON.stringify(data)); } catch (e) {}
+    }
+    function createId(p = 'id') {
+      return p + '_' + Date.now().toString(36) + '_' + Math.random().toString(36).slice(2, 7);
+    }
+    function normalizePhone(raw) {
+      return String(raw || '').replace(/[^0-9]/g, '');
+    }
+    function escapeHtml(s) {
+      return String(s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+    }
+    function getInitial(name, fallback) {
+      return ((name || fallback || 'M').trim().charAt(0)).toUpperCase();
+    }
+    function showToast(msg, type = 'info') {
+      const c = document.getElementById('toast-container');
+      const el = document.createElement('div');
+      const cls = type === 'error' ? 'bg-rose-600 text-white' : type === 'success' ? 'bg-emerald-700 text-white' : 'bg-slate-900 text-white';
+      el.className = `toast-enter pointer-events-auto px-4 py-2.5 rounded-xl shadow-lg text-xs font-semibold ${cls}`;
+      el.textContent = msg;
+      c.appendChild(el);
+      setTimeout(() => { el.style.opacity = '0'; setTimeout(() => el.remove(), 260); }, 3200);
+    }
+
+    function getMdsAccounts() {
+      const ms = safeRead(MDS_MAIL_KEY);
+      return (ms && Array.isArray(ms.accounts)) ? ms.accounts : [];
+    }
+    function upsertAccount(acc) {
+      if (!acc || !acc.email) return null;
+      const ms = safeRead(MDS_MAIL_KEY) || { currentUserEmail: null, accounts: [], messages: [], contactsByUser: {} };
+      const idx = ms.accounts.findIndex(a => a.email === acc.email);
+      if (idx === -1) ms.accounts.push(acc);
+      else ms.accounts[idx] = { ...ms.accounts[idx], ...acc };
+      safeWrite(MDS_MAIL_KEY, ms);
+      return acc;
+    }
+
+    let callState = safeRead(MDS_CALL_KEY) || { currentUserEmail: null, contactsByUser: {}, blockedByUser: {} };
+    if (!callState.contactsByUser) callState.contactsByUser = {};
+    if (!callState.blockedByUser) callState.blockedByUser = {};
+
+    function saveCallState() { safeWrite(MDS_CALL_KEY, callState); }
+    function getMe() {
+      if (!callState.currentUserEmail) return null;
+      return getMdsAccounts().find(a => a.email === callState.currentUserEmail) || null;
+    }
+    function getMyContacts() {
+      if (!callState.currentUserEmail) return [];
+      if (!callState.contactsByUser[callState.currentUserEmail]) callState.contactsByUser[callState.currentUserEmail] = [];
+      return callState.contactsByUser[callState.currentUserEmail];
+    }
+    function getMyBlocked() {
+      if (!callState.currentUserEmail) return [];
+      if (!callState.blockedByUser[callState.currentUserEmail]) callState.blockedByUser[callState.currentUserEmail] = [];
+      return callState.blockedByUser[callState.currentUserEmail];
+    }
+
+    // ==================== RINGTONE (Web Audio API) ====================
+    function playRingBeep() {
+      try {
+        const AudioCtx = window.AudioContext || window.webkitAudioContext;
+        if (!AudioCtx) return;
+        const ctx = new AudioCtx();
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = 'sine';
+        osc.frequency.value = speakerOn ? 520 : 440;
+        gain.gain.value = speakerOn ? 0.2 : 0.08;
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start();
+        setTimeout(() => { osc.stop(); ctx.close(); }, 350);
+      } catch (e) {}
+    }
+    function startRingtone() {
+      stopRingtone();
+      playRingBeep();
+      ringtoneInterval = setInterval(playRingBeep, 1500);
+    }
+    function stopRingtone() {
+      if (ringtoneInterval) { clearInterval(ringtoneInterval); ringtoneInterval = null; }
+    }
+
+    // ==================== FIREBASE FIRESTORE SYNC ====================
+    function initFirebase() {
+      try {
+        if (!window.firebase) return;
+        if (!firebase.apps.length) firebase.initializeApp(FIREBASE_CONFIG);
+        fsDb = firebase.firestore();
+        document.getElementById('cloud-dot').className = 'w-2.5 h-2.5 rounded-full bg-emerald-500';
+
+        // Sync accounts live
+        fsDb.collection('mds_accounts').onSnapshot((snap) => {
+          snap.forEach(doc => {
+            const acc = doc.data();
+            if (acc && acc.email) upsertAccount(acc);
+          });
+          if (callState.currentUserEmail) renderContacts();
+        }, () => {
+          document.getElementById('cloud-dot').className = 'w-2.5 h-2.5 rounded-full bg-amber-400';
+        });
+
+        // Listen for live calls
+        fsDb.collection('mds_calls').onSnapshot((snap) => {
+          const me = getMe();
+          if (!me) return;
+          snap.docChanges().forEach(change => {
+            const c = change.doc.data();
+            if (!c) return;
+            const callId = change.doc.id;
+
+            // Incoming call to me
+            if (c.toEmail === me.email && c.status === 'ringing' && callId !== activeCallDocId) {
+              // Check if caller is blocked -> auto hang up immediately!
+              const blocked = getMyBlocked();
+              if (blocked.includes(c.fromEmail)) {
+                fsDb.collection('mds_calls').doc(callId).update({ status: 'blocked', endedAt: Date.now() }).catch(() => {});
+                return;
+              }
+              showIncomingCall(callId, c);
+            }
+
+            // Updates to my active call
+            if (callId === activeCallDocId) {
+              if (c.status === 'answered') {
+                document.getElementById('call-status-label').textContent = 'متصل الآن';
+                startCallTimer();
+              } else if (c.status === 'declined' || c.status === 'blocked' || c.status === 'ended') {
+                showToast(c.status === 'blocked' ? 'تم إغلاق المكالمة (الرقم محظور)' : c.status === 'declined' ? 'تم رفض المكالمة' : 'انتهت المكالمة');
+                closeActiveCallUI();
+              }
+            }
+          });
+        }, () => {});
+      } catch (e) {}
+    }
+
+    // ==================== AUTH (PHONE OTP + MDS MAIL QUICK LOGIN) ====================
+    function sendOtpViaLiveMail(phone, code) {
+      const originParam = (window.location.origin && window.location.origin !== 'null') ? encodeURIComponent(window.location.origin) : '';
+      const url = `${MDS_MAIL_LIVE_URL}?mds_action=send_otp&phone=${encodeURIComponent(phone)}&code=${encodeURIComponent(code)}&app=${encodeURIComponent('MDS Call')}${originParam ? '&origin=' + originParam : ''}`;
+      window.open(url, 'mds_mail_otp', 'width=480,height=660,resizable=yes,scrollbars=yes');
+      if (fsDb) {
+        const acc = getMdsAccounts().find(a => normalizePhone(a.phone) === normalizePhone(phone));
+        if (acc) {
+          fsDb.collection('mds_mail_messages').add({
+            id: createId('msg'),
+            owner: acc.email,
+            folder: 'inbox',
+            fromName: 'MDS Call — رمز التحقق',
+            fromEmail: 'otp@mds.com',
+            toEmail: acc.email,
+            subject: `رمز الدخول إلى MDS Call: ${code}`,
+            body: `مرحباً ${acc.name}، رمز الدخول إلى تطبيق MDS Call هو:\n\n${code}`,
+            timestamp: Date.now(),
+            unread: true,
+            starred: true
+          }).catch(() => {});
+        }
+      }
+    }
+
+    document.getElementById('phone-login-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const err = document.getElementById('err-phone-login');
+      err.classList.add('hidden');
+      const raw = document.getElementById('login-phone-input').value.trim();
+      const digits = normalizePhone(raw);
+      if (digits.length < 6) {
+        err.textContent = 'أدخل رقم هاتف MDS صحيحاً.';
+        err.classList.remove('hidden');
+        return;
+      }
+      const acc = getMdsAccounts().find(a => normalizePhone(a.phone) === digits) || null;
+      const code = String(Math.floor(100000 + Math.random() * 900000));
+      pendingOtp = { code, account: acc, phone: raw };
+      sendOtpViaLiveMail(acc ? acc.phone : raw, code);
+      document.getElementById('otp-sent-to').textContent = acc ? acc.email : raw;
+      document.getElementById('otp-preview').textContent = code;
+      document.getElementById('otp-preview').classList.add('hidden');
+      document.getElementById('auth-phone-step').classList.add('hidden');
+      document.getElementById('auth-otp-step').classList.remove('hidden');
+      showToast('تم إرسال رمز OTP إلى MDS Mail', 'success');
+    });
+
+    document.getElementById('toggle-otp-btn').addEventListener('click', () => {
+      document.getElementById('otp-preview').classList.toggle('hidden');
+    });
+    document.getElementById('otp-back-btn').addEventListener('click', () => {
+      document.getElementById('auth-otp-step').classList.add('hidden');
+      document.getElementById('auth-phone-step').classList.remove('hidden');
+    });
+
+    document.getElementById('otp-verify-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const err = document.getElementById('err-otp-login');
+      err.classList.add('hidden');
+      const val = document.getElementById('otp-input').value.trim();
+      if (!pendingOtp || val !== pendingOtp.code) {
+        err.textContent = 'رمز التحقق غير صحيح.';
+        err.classList.remove('hidden');
+        return;
+      }
+      if (!pendingOtp.account) {
+        err.textContent = 'هذا الرقم غير مسجل في المنصة. استخدم تسجيل الدخول عبر MDS Mail.';
+        err.classList.remove('hidden');
+        return;
+      }
+      finishLogin(pendingOtp.account);
+      pendingOtp = null;
+    });
+
+    document.getElementById('quick-mds-login-btn').addEventListener('click', () => {
+      const token = Math.random().toString(36).slice(2) + Date.now().toString(36);
+      const originParam = (window.location.origin && window.location.origin !== 'null') ? encodeURIComponent(window.location.origin) : '';
+      const url = `${MDS_MAIL_LIVE_URL}?loginid=${encodeURIComponent(token)}&app=${encodeURIComponent('MDS Call')}${originParam ? '&origin=' + originParam : ''}`;
+      window.open(url, 'mds_call_oauth', 'width=460,height=680,resizable=yes,scrollbars=yes');
+    });
+
+    window.addEventListener('message', (event) => {
+      if (event.origin !== MDS_MAIL_ORIGIN) return;
+      const d = event.data;
+      if (!d || typeof d !== 'object') return;
+      if (d.type === 'MDS_AUTH_SUCCESS' && d.user && d.user.email) {
+        const acc = upsertAccount(d.user);
+        finishLogin(acc);
+      } else if (d.type === 'MDS_OTP_DELIVERED' && d.delivered && d.email) {
+        const acc = upsertAccount({ name: d.name || d.email.split('@')[0], email: d.email, phone: d.phone || (pendingOtp ? pendingOtp.phone : '') });
+        if (pendingOtp) pendingOtp.account = acc;
+        document.getElementById('otp-sent-to').textContent = d.email;
+      }
+    });
+
+    function finishLogin(acc) {
+      callState.currentUserEmail = acc.email;
+      saveCallState();
+      if (fsDb) {
+        fsDb.collection('mds_accounts').doc(acc.email).set(acc, { merge: true }).catch(() => {});
+      }
+      if ('Notification' in window && Notification.permission === 'default') {
+        try { Notification.requestPermission(); } catch (e) {}
+      }
+      switchTab('keypad');
+      renderAll();
+      showToast(`مرحباً ${acc.name}!`, 'success');
+    }
+
+    // ==================== RENDER & TABS ====================
+    function renderAll() {
+      const me = getMe();
+      const authView = document.getElementById('auth-view');
+      const appView = document.getElementById('app-view');
+      if (!me) {
+        authView.classList.remove('hidden');
+        appView.classList.add('hidden');
+        if (window.lucide) lucide.createIcons();
+        return;
+      }
+      authView.classList.add('hidden');
+      appView.classList.remove('hidden');
+      document.getElementById('me-avatar').textContent = getInitial(me.name, me.email);
+      document.getElementById('me-name').textContent = me.name;
+      document.getElementById('me-phone').textContent = me.phone || me.email;
+      renderContacts();
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function switchTab(tab) {
+      const isKeypad = tab === 'keypad';
+      document.getElementById('tab-keypad-view').classList.toggle('hidden', !isKeypad);
+      document.getElementById('tab-contacts-view').classList.toggle('hidden', isKeypad);
+      const nk = document.getElementById('nav-keypad-btn');
+      const nc = document.getElementById('nav-contacts-btn');
+      nk.className = `flex flex-col items-center justify-center gap-1 text-xs transition ${isKeypad ? 'text-emerald-700 font-bold' : 'text-slate-500 font-semibold'}`;
+      nk.querySelector('span').className = `px-5 py-1 rounded-full ${isKeypad ? 'bg-emerald-100' : ''}`;
+      nc.className = `flex flex-col items-center justify-center gap-1 text-xs transition ${!isKeypad ? 'text-emerald-700 font-bold' : 'text-slate-500 font-semibold'}`;
+      nc.querySelector('span').className = `px-5 py-1 rounded-full ${!isKeypad ? 'bg-emerald-100' : ''}`;
+      if (window.lucide) lucide.createIcons();
+    }
+
+    document.getElementById('nav-keypad-btn').addEventListener('click', () => switchTab('keypad'));
+    document.getElementById('nav-contacts-btn').addEventListener('click', () => switchTab('contacts'));
+
+    // ==================== DIAL PAD ====================
+    const dialInput = document.getElementById('dial-input');
+    function updateDialMatch() {
+      const digits = normalizePhone(dialInput.value);
+      const hint = document.getElementById('dial-match-hint');
+      document.getElementById('dial-error').classList.add('hidden');
+      if (digits.length < 4) { hint.textContent = ''; return; }
+      const match = getMdsAccounts().find(a => normalizePhone(a.phone) === digits);
+      hint.textContent = match ? `✓ ${match.name}` : '';
+    }
+    dialInput.addEventListener('input', updateDialMatch);
+    document.querySelectorAll('[data-digit]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        dialInput.value += btn.dataset.digit;
+        updateDialMatch();
+      });
+    });
+    document.getElementById('dial-plus-btn').addEventListener('click', () => {
+      dialInput.value += '+';
+      updateDialMatch();
+    });
+    document.getElementById('dial-backspace-btn').addEventListener('click', () => {
+      dialInput.value = dialInput.value.slice(0, -1);
+      updateDialMatch();
+    });
+
+    document.getElementById('dial-call-btn').addEventListener('click', () => {
+      const digits = normalizePhone(dialInput.value);
+      const err = document.getElementById('dial-error');
+      err.classList.add('hidden');
+      if (digits.length < 6) {
+        err.textContent = 'أدخل رقم هاتف MDS صحيحاً.';
+        err.classList.remove('hidden');
+        return;
+      }
+      const target = getMdsAccounts().find(a => normalizePhone(a.phone) === digits);
+      if (!target) {
+        err.textContent = 'خطأ: هذا الرقم غير مسجل في المنصة!';
+        err.classList.remove('hidden');
+        return;
+      }
+      placeCallToAccount(target);
+    });
+
+    // ==================== CONTACTS & BLOCKING ====================
+    function renderContacts() {
+      const list = document.getElementById('contacts-list');
+      const contacts = getMyContacts();
+      const blocked = getMyBlocked();
+      if (!contacts.length) {
+        list.innerHTML = `<div class="p-10 text-center text-xs text-slate-400">لا توجد جهات اتصال بعد.<br/>اضغط "إضافة رقم" لإضافة شخص مسجل بالمنصة.</div>`;
+        return;
+      }
+      list.innerHTML = contacts.map(c => {
+        const isBlocked = blocked.includes(c.email);
+        return `
+          <button type="button" data-contact-email="${escapeHtml(c.email)}" class="w-full px-3.5 py-3 flex items-center gap-3 hover:bg-emerald-50/70 rounded-2xl transition text-right">
+            <div class="w-11 h-11 rounded-full ${isBlocked ? 'bg-rose-500' : 'bg-emerald-600'} text-white font-bold flex items-center justify-center shrink-0">${escapeHtml(getInitial(c.name, c.email))}</div>
+            <div class="min-w-0 flex-1">
+              <div class="flex items-center gap-1.5">
+                <span class="text-sm font-bold text-slate-900 truncate">${escapeHtml(c.name)}</span>
+                ${isBlocked ? '<span class="px-1.5 py-0.5 rounded-full bg-rose-100 text-rose-700 text-[9px] font-bold">محظور</span>' : ''}
+              </div>
+              <p class="text-xs text-slate-500 ltr text-right truncate">${escapeHtml(c.phone || c.email)}</p>
+            </div>
+            <i data-lucide="chevron-left" class="w-4 h-4 text-slate-400 shrink-0"></i>
+          </button>
+        `;
+      }).join('');
+      list.querySelectorAll('[data-contact-email]').forEach(btn => {
+        btn.addEventListener('click', () => openContactActions(btn.dataset.contactEmail));
+      });
+      if (window.lucide) lucide.createIcons();
+    }
+
+    document.getElementById('open-add-contact-btn').addEventListener('click', () => {
+      document.getElementById('new-contact-phone').value = '';
+      document.getElementById('new-contact-name').value = '';
+      document.getElementById('err-add-contact').classList.add('hidden');
+      document.getElementById('add-contact-modal').classList.remove('hidden');
+    });
+    document.getElementById('close-add-contact-btn').addEventListener('click', () => {
+      document.getElementById('add-contact-modal').classList.add('hidden');
+    });
+
+    document.getElementById('add-contact-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const err = document.getElementById('err-add-contact');
+      err.classList.add('hidden');
+      const rawPhone = document.getElementById('new-contact-phone').value.trim();
+      const customName = document.getElementById('new-contact-name').value.trim();
+      const digits = normalizePhone(rawPhone);
+      const matched = getMdsAccounts().find(a => normalizePhone(a.phone) === digits && digits.length >= 6);
+      if (!matched) {
+        err.textContent = 'خطأ: هذا الرقم غير مسجل في المنصة!';
+        err.classList.remove('hidden');
+        return;
+      }
+      const me = getMe();
+      if (matched.email === me.email) {
+        err.textContent = 'لا يمكنك إضافة رقمك الشخصي.';
+        err.classList.remove('hidden');
+        return;
+      }
+      const contacts = getMyContacts();
+      if (!contacts.some(c => c.email === matched.email)) {
+        contacts.unshift({ email: matched.email, name: customName || matched.name, phone: matched.phone });
+        saveCallState();
+      }
+      document.getElementById('add-contact-modal').classList.add('hidden');
+      renderContacts();
+      showToast(`تمت إضافة ${customName || matched.name}`, 'success');
+    });
+
+    function openContactActions(email) {
+      const c = getMyContacts().find(x => x.email === email);
+      if (!c) return;
+      selectedActionContactEmail = email;
+      const isBlocked = getMyBlocked().includes(email);
+      document.getElementById('action-avatar').textContent = getInitial(c.name, c.email);
+      document.getElementById('action-avatar').className = `w-16 h-16 mx-auto rounded-full ${isBlocked ? 'bg-rose-500' : 'bg-emerald-600'} text-white text-2xl font-bold flex items-center justify-center`;
+      document.getElementById('action-name').textContent = c.name;
+      document.getElementById('action-phone').textContent = c.phone || c.email;
+      document.getElementById('action-blocked-badge').classList.toggle('hidden', !isBlocked);
+      document.getElementById('action-block-label').textContent = isBlocked ? 'إلغاء الحظر' : 'حظر الرقم';
+      document.getElementById('contact-actions-modal').classList.remove('hidden');
+      if (window.lucide) lucide.createIcons();
+    }
+    document.getElementById('close-action-modal-btn').addEventListener('click', () => {
+      document.getElementById('contact-actions-modal').classList.add('hidden');
+    });
+    document.getElementById('action-call-btn').addEventListener('click', () => {
+      const c = getMyContacts().find(x => x.email === selectedActionContactEmail);
+      document.getElementById('contact-actions-modal').classList.add('hidden');
+      if (c) placeCallToAccount(c);
+    });
+    document.getElementById('action-block-btn').addEventListener('click', () => {
+      if (!selectedActionContactEmail) return;
+      let blocked = getMyBlocked();
+      if (blocked.includes(selectedActionContactEmail)) {
+        callState.blockedByUser[callState.currentUserEmail] = blocked.filter(e => e !== selectedActionContactEmail);
+        showToast('تم إلغاء الحظر', 'success');
+      } else {
+        blocked.push(selectedActionContactEmail);
+        showToast('تم حظر الرقم — ستُغلق مكالماته تلقائياً', 'info');
+      }
+      saveCallState();
+      renderContacts();
+      openContactActions(selectedActionContactEmail);
+    });
+
+    // ==================== CALLING & NOTIFICATIONS ====================
+    function startCallTimer() {
+      clearInterval(callTimerInterval);
+      callSeconds = 0;
+      document.getElementById('call-timer').textContent = '00:00';
+      callTimerInterval = setInterval(() => {
+        callSeconds++;
+        const m = String(Math.floor(callSeconds / 60)).padStart(2, '0');
+        const s = String(callSeconds % 60).padStart(2, '0');
+        document.getElementById('call-timer').textContent = `${m}:${s}`;
+      }, 1000);
+    }
+
+    function stopMicStream() {
+      if (localMicStream) {
+        try { localMicStream.getTracks().forEach((t) => t.stop()); } catch (e) {}
+        localMicStream = null;
+      }
+      micMuted = false;
+      updateMicUI();
+    }
+
+    async function ensureMicPermission() {
+      if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+        showToast('المتصفح لا يدعم الميكروفون أو الصفحة ليست عبر HTTPS', 'error');
+        return false;
+      }
+      try {
+        stopMicStream();
+        localMicStream = await navigator.mediaDevices.getUserMedia({
+          audio: {
+            echoCancellation: true,
+            noiseSuppression: true,
+            autoGainControl: true
+          }
+        });
+        micMuted = false;
+        updateMicUI();
+        return true;
+      } catch (err) {
+        const name = err && err.name ? err.name : '';
+        if (name === 'NotAllowedError' || name === 'PermissionDeniedError') {
+          showToast('تم رفض إذن الميكروفون — اسمح به من إعدادات المتصفح', 'error');
+        } else if (name === 'NotFoundError' || name === 'DevicesNotFoundError') {
+          showToast('لم يتم العثور على ميكروفون متصل بالجهاز', 'error');
+        } else if (name === 'NotReadableError' || name === 'TrackStartError') {
+          showToast('الميكروفون مستخدم حالياً من تطبيق آخر', 'error');
+        } else {
+          showToast('تعذر الوصول للميكروفون — تأكد من فتح التطبيق عبر HTTPS', 'error');
+        }
+        return false;
+      }
+    }
+
+    function updateMicUI() {
+      const circle = document.getElementById('mic-circle');
+      const label = document.getElementById('mic-label');
+      const icon = document.getElementById('mic-icon');
+      if (!circle || !label) return;
+      if (micMuted) {
+        circle.className = 'w-16 h-16 rounded-full bg-rose-500 text-white flex items-center justify-center shadow-lg transition';
+        label.textContent = 'الميكروفون: مكتوم';
+        if (icon) icon.setAttribute('data-lucide', 'mic-off');
+      } else {
+        circle.className = 'w-16 h-16 rounded-full bg-white/15 hover:bg-white/25 text-white flex items-center justify-center transition';
+        label.textContent = localMicStream ? 'الميكروفون: يعمل' : 'الميكروفون';
+        if (icon) icon.setAttribute('data-lucide', 'mic');
+      }
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function openActiveCallUI(peerName, peerPhone, statusText) {
+      speakerOn = false;
+      updateSpeakerUI();
+      updateMicUI();
+      document.getElementById('call-peer-avatar').textContent = getInitial(peerName, peerPhone);
+      document.getElementById('call-peer-name').textContent = peerName;
+      document.getElementById('call-peer-phone').textContent = peerPhone;
+      document.getElementById('call-status-label').textContent = statusText;
+      document.getElementById('call-timer').textContent = '00:00';
+      document.getElementById('active-call-overlay').classList.remove('hidden');
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function closeActiveCallUI() {
+      stopRingtone();
+      stopMicStream();
+      clearInterval(callTimerInterval);
+      callTimerInterval = null;
+      activeCallDocId = null;
+      document.getElementById('active-call-overlay').classList.add('hidden');
+    }
+
+    async function placeCallToAccount(target) {
+      const me = getMe();
+      if (!me) return;
+      if (target.email === me.email) {
+        showToast('لا يمكنك الاتصال برقمك الشخصي', 'error');
+        return;
+      }
+      if (getMyBlocked().includes(target.email)) {
+        showToast('هذا الرقم محظور — ألغِ الحظر أولاً للاتصال به', 'error');
+        return;
+      }
+      const hasMic = await ensureMicPermission();
+      if (!hasMic) return;
+      const callId = createId('call');
+      activeCallDocId = callId;
+      openActiveCallUI(target.name, target.phone || target.email, 'جاري الاتصال...');
+      if (fsDb) {
+        fsDb.collection('mds_calls').doc(callId).set({
+          fromEmail: me.email,
+          fromName: me.name,
+          fromPhone: me.phone || '',
+          toEmail: target.email,
+          toPhone: target.phone || '',
+          status: 'ringing',
+          createdAt: Date.now()
+        }).catch(() => {});
+      }
+    }
+
+    function showIncomingCall(callId, c) {
+      incomingCallDoc = { callId, ...c };
+      document.getElementById('incoming-avatar').textContent = getInitial(c.fromName, c.fromPhone);
+      document.getElementById('incoming-name').textContent = c.fromName || 'مستخدم MDS';
+      document.getElementById('incoming-phone').textContent = c.fromPhone || c.fromEmail;
+      document.getElementById('incoming-call-banner').classList.remove('hidden');
+      startRingtone();
+      if ('Notification' in window && Notification.permission === 'granted') {
+        try {
+          new Notification(`مكالمة واردة من ${c.fromName}`, { body: c.fromPhone || c.fromEmail });
+        } catch (e) {}
+      }
+      if (window.lucide) lucide.createIcons();
+    }
+
+    document.getElementById('incoming-answer-btn').addEventListener('click', async () => {
+      if (!incomingCallDoc) return;
+      const callData = incomingCallDoc;
+      stopRingtone();
+      const hasMic = await ensureMicPermission();
+      if (!hasMic) return;
+      activeCallDocId = callData.callId;
+      document.getElementById('incoming-call-banner').classList.add('hidden');
+      openActiveCallUI(callData.fromName, callData.fromPhone || callData.fromEmail, 'متصل الآن');
+      startCallTimer();
+      if (fsDb) {
+        fsDb.collection('mds_calls').doc(activeCallDocId).update({ status: 'answered', answeredAt: Date.now() }).catch(() => {});
+      }
+      incomingCallDoc = null;
+    });
+
+    document.getElementById('incoming-decline-btn').addEventListener('click', () => {
+      stopRingtone();
+      document.getElementById('incoming-call-banner').classList.add('hidden');
+      if (incomingCallDoc && fsDb) {
+        fsDb.collection('mds_calls').doc(incomingCallDoc.callId).update({ status: 'declined', endedAt: Date.now() }).catch(() => {});
+      }
+      incomingCallDoc = null;
+    });
+
+    function updateSpeakerUI() {
+      const circle = document.getElementById('speaker-circle');
+      const label = document.getElementById('speaker-label');
+      if (speakerOn) {
+        circle.className = 'w-16 h-16 rounded-full bg-white text-[#064e3b] flex items-center justify-center shadow-lg transition';
+        label.textContent = 'السبيكر: مفعّل';
+      } else {
+        circle.className = 'w-16 h-16 rounded-full bg-white/15 hover:bg-white/25 text-white flex items-center justify-center transition';
+        label.textContent = 'السبيكر';
+      }
+    }
+
+    document.getElementById('mic-toggle-btn').addEventListener('click', async () => {
+      if (!localMicStream) {
+        const ok = await ensureMicPermission();
+        if (ok) showToast('تم تفعيل الميكروفون');
+        return;
+      }
+      micMuted = !micMuted;
+      localMicStream.getAudioTracks().forEach((t) => { t.enabled = !micMuted; });
+      updateMicUI();
+      showToast(micMuted ? 'تم كتم الميكروفون' : 'تم تشغيل الميكروفون');
+    });
+
+    document.getElementById('speaker-toggle-btn').addEventListener('click', () => {
+      speakerOn = !speakerOn;
+      updateSpeakerUI();
+      showToast(speakerOn ? 'تم تشغيل السبيكر (صوت مرتفع)' : 'تم إيقاف السبيكر');
+    });
+
+    document.getElementById('end-call-btn').addEventListener('click', () => {
+      if (activeCallDocId && fsDb) {
+        fsDb.collection('mds_calls').doc(activeCallDocId).update({ status: 'ended', endedAt: Date.now() }).catch(() => {});
+      }
+      closeActiveCallUI();
+    });
+
+    document.getElementById('logout-btn').addEventListener('click', () => {
+      callState.currentUserEmail = null;
+      saveCallState();
+      renderAll();
+    });
+
+    // ==================== INIT ====================
+    initFirebase();
+    renderAll();
+  </script>
+
+  <!-- PWA Install Support -->
+  <div id="mds-pwa-install-wrap" style="display:none;position:fixed;bottom:18px;left:18px;z-index:9999;direction:rtl;font-family:'Segoe UI',Tahoma,system-ui,sans-serif;">
+    <button id="mds-pwa-install-btn" type="button" style="display:inline-flex;align-items:center;gap:8px;background:#1e40af;color:#fff;border:none;border-radius:9999px;padding:10px 16px;font-size:13px;font-weight:700;cursor:pointer;box-shadow:0 8px 24px rgba(15,23,42,0.22);">
+      <span>📲</span>
+      <span>تثبيت MDS Call</span>
+    </button>
+    <button id="mds-pwa-dismiss-btn" type="button" aria-label="إخفاء" style="margin-right:4px;background:#fff;color:#475569;border:1px solid #cbd5e1;border-radius:9999px;width:30px;height:30px;font-size:13px;font-weight:700;cursor:pointer;box-shadow:0 4px 12px rgba(15,23,42,0.12);">×</button>
+  </div>
+  <script>
+    (() => {
+      if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('./sw-call.js').catch(() => {});
+        });
+      }
+      
+      let _deferredPrompt = null;
+      const wrap = document.getElementById('mds-pwa-install-wrap');
+      const installBtn = document.getElementById('mds-pwa-install-btn');
+      const dismissBtn = document.getElementById('mds-pwa-dismiss-btn');
+      const isStandalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+      if (isStandalone) return;
+      window.addEventListener('beforeinstallprompt', (e) => {
+        e.preventDefault();
+        _deferredPrompt = e;
+        if (wrap) wrap.style.display = 'flex';
+      });
+      if (installBtn) {
+        installBtn.addEventListener('click', async () => {
+          if (!_deferredPrompt) return;
+          _deferredPrompt.prompt();
+          try { await _deferredPrompt.userChoice; } catch (_) {}
+          _deferredPrompt = null;
+          if (wrap) wrap.style.display = 'none';
+        });
+      }
+      if (dismissBtn) {
+        dismissBtn.addEventListener('click', () => {
+          if (wrap) wrap.style.display = 'none';
+        });
+      }
+      window.addEventListener('appinstalled', () => {
+        _deferredPrompt = null;
+        if (wrap) wrap.style.display = 'none';
+      });
+    })();
+  </script>
+</body>
+</html>
